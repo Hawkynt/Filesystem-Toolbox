@@ -19,6 +19,8 @@
 
 > A Windows tray application that protects folders - especially on USB sticks and SD cards that silently "forget" data as their flash cells lose charge - by detecting bit rot through SHA-512 checksums, repairing it from locally stored Reed-Solomon parity (and versioned GFS backups), and preventing it by periodically rewriting aging files to recharge the cells.
 
+![Filesystem-Toolbox](docs/hero.svg)
+
 ## 🧭 Vision
 
 Flash memory forgets. A USB stick or SD card left in a drawer loses charge in its cells, and the
